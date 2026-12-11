@@ -4,23 +4,44 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Política de privacidade - Shorts Uploader</title>
-<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.6;color:#222}h2{margin-top:2em}</style>
+<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:32px auto;padding:0 20px;line-height:1.55;color:#222}h2{margin-top:1.6em}nav a{margin-right:14px}.yt{background:#fff0f0;border-left:4px solid #f00;padding:10px 14px}</style>
 </head>
 <body>
+<nav><a href="./">Início</a><a href="privacidade.html">Política de privacidade</a><a href="termos.html">Termos de uso</a></nav>
 <h1>Política de privacidade — Shorts Uploader</h1>
 <p>Atualizada em 11/12/2026.</p>
 <p>O Shorts Uploader é uma ferramenta de uso pessoal. Ele só é usado pelo próprio dono, para enviar vídeos ao canal do YouTube dele.</p>
-<h2>Dados acessados</h2>
-<p>O app pede apenas a permissão <code>youtube.upload</code>, usada exclusivamente para enviar vídeos ao canal do dono. Ele não lê, coleta nem armazena dados de outras pessoas, inscritos, comentários ou e-mails.</p>
-<h2>Armazenamento</h2>
-<p>A credencial de acesso fica guardada como segredo criptografado na conta do dono no GitHub e não é compartilhada com terceiros.</p>
+
+<h2>Uso dos Serviços de API do YouTube</h2>
+<p class="yt">O Shorts Uploader usa os <strong>Serviços de API do YouTube</strong>. Ao usar o Shorts Uploader, você concorda com os
+<a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a>. Os dados tratados pelos Serviços de API do YouTube estão sujeitos à
+<a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</p>
+
+<h2>Dados acessados, usados e armazenados</h2>
+<p>O app pede apenas a permissão <code>youtube.upload</code>, usada exclusivamente para enviar vídeos ao canal do dono (método <code>videos.insert</code>). Ele não lê, coleta nem armazena dados de outras pessoas, inscritos, comentários, estatísticas ou e-mails, e não compartilha dados com terceiros.</p>
+<p>A única informação guardada é o token de acesso OAuth do dono, armazenado como segredo criptografado na conta do dono no GitHub. O app também mantém um histórico interno com data, tema e ID dos vídeos que ele mesmo publicou.</p>
+
+<h2>Cookies</h2>
+<p>O app não usa cookies nem armazena informações no dispositivo do usuário.</p>
+
+<h2>Exclusão de dados e revogação de acesso</h2>
+<p>O acesso pode ser revogado a qualquer momento na página de permissões da Conta do Google:
+<a href="https://security.google.com/settings/security/permissions">security.google.com/settings/security/permissions</a>.
+Ao revogar o acesso, o token deixa de funcionar e é apagado do GitHub em até 7 dias. Para solicitar a exclusão de qualquer dado armazenado,
+abra uma solicitação em <a href="https://github.com/eugustavo61-spec/shorts-uploader/issues">github.com/eugustavo61-spec/shorts-uploader/issues</a>; os dados são excluídos em até 7 dias.</p>
+
 <h2>Uso dos dados do Google</h2>
-<p>O uso de informações recebidas das APIs do Google segue a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de uso limitado. O app também segue os <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a> e a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</p>
-<h2>Revogar acesso</h2>
-<p>O acesso pode ser revogado a qualquer momento em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+<p>O uso de informações recebidas das APIs do Google segue a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de uso limitado.</p>
 
 <hr>
 <h1>Privacy policy — Shorts Uploader</h1>
-<p>Shorts Uploader is a personal tool used only by its owner to upload videos to the owner's own YouTube channel. It requests only the <code>youtube.upload</code> scope and does not read, collect or store any other user data. The access credential is stored as an encrypted secret in the owner's GitHub account and is never shared. Use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements, the YouTube Terms of Service and the Google Privacy Policy. Access can be revoked at any time at myaccount.google.com/permissions.</p>
+<p>Shorts Uploader uses the <strong>YouTube API Services</strong>. By using it you agree to be bound by the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>; see also the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+It is a personal tool used only by its owner to upload videos to the owner's own channel. It requests only the <code>youtube.upload</code> scope,
+does not read, collect, store or share any other user data and uses no cookies. The OAuth token is stored as an encrypted GitHub secret.
+Access can be revoked at any time at <a href="https://security.google.com/settings/security/permissions">security.google.com/settings/security/permissions</a>;
+stored data is deleted within 7 days of revocation or of a request via GitHub issues.
+Use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.</p>
+<p><small>https://eugustavo61-spec.github.io/shorts-uploader/privacidade.html</small></p>
 </body>
 </html>
